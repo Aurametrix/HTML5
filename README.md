@@ -17,6 +17,8 @@
 
 + [Just-add-water CSS animations](http://daneden.github.io/animate.css/)
 + [MAGICK.CSS](https://css.winterveil.net/) - Minimalist CSS -- [code](https://github.com/wintermute-cell/magick.css/blob/master/magick.css)
++ [DryLyrics](https://github.com/mquan/drylyrics) -  visualizing song lyrics as a phrase graph
+[demo](ttps://mquan.github.io/drylyrics) 
 
 + [css grid generator](https://www.layoutit.com/grid)
 

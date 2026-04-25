@@ -26,6 +26,7 @@
 + [springs and bouncess in modern css](https://www.joshwcomeau.com/animation/linear-timing-function/)
 
 + [CSS Reference](https://cssreference.io/)
++ [CSS as a query language](https://evdc.me/blog/css-query)
 + [Animotion](https://cssanimotion.pages.dev/) - a visual CSS animation app
 
 + [CSS tips](https://jrl.ninja/etc/1/)

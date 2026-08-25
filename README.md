@@ -88,6 +88,8 @@
 + [HTML sanitizer API](https://developer.mozilla.org/en-US/docs/Web/API/HTML_Sanitizer_API); [source on github](https://github.com/mdn/content/blob/main/files/en-us/web/api/html_sanitizer_api/index.html)
 + [web framework for cross-browser tests](https://www.w3.org/TR/webdriver2/Web Driver)
 + [W3](https://news.ycombinator.com/item?id=30129394) - decentralized web
++ [Cover your tracks - tet your browser](https://coveryourtracks.eff.org/)
++ [GlassBox - what the browser reveals](https://glassbox.codecanary.org/)
 
 
 ### Colors

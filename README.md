@@ -258,6 +258,7 @@ A minimalist stylesheet for HTML elements
 + [static (serverless) status page](https://github.com/cstate)
   
 + [Dashy](https://github.com/Lissy93/dashy) - self-hosted homepage for your homelab
++ [Railway](https://railway.com/websites) - [free hosting for static sites](https://blog.railway.com/p/railway-websites)
 + [homer](https://github.com/bastienwirtz/homer)
 
 + [heimdall](https://github.com/linuxserver/Heimdall
